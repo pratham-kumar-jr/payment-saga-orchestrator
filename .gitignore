@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# TypeScript build output. Every package compiles to its own dist/ via
+# tsconfig outDir, and services run from it in the container.
+dist/
+*.tsbuildinfo
+
+# Secrets. .env.example is committed and carries dev-only placeholders;
+# .env is per-machine and never is.
+.env
+.env.*
+!.env.example
+
+# Test and coverage output
+coverage/
+.vitest/
+*.lcov
+
+# Logs, including anything pino writes to a file rather than stdout
+*.log
+logs/
+npm-debug.log*
+pnpm-debug.log*
+
+# Editor and OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Local container state, if a volume is ever bind-mounted rather than named
+.docker-data/

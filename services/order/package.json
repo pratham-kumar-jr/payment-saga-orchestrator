@@ -1,0 +1,23 @@
+{
+  "name": "@saga/order-service",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/main.ts",
+    "start": "node dist/main.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@saga/contracts": "workspace:*",
+    "fastify": "^5.0.0",
+    "pg": "^8.13.0",
+    "pino": "^9.5.0",
+    "zod": "^3.23.8",
+    "@saga/messaging": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.11.10"
+  }
+}
