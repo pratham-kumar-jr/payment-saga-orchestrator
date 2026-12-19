@@ -1,6 +1,6 @@
 # Kafka Saga Orchestrator
 
-> **Status: in progress – Slice 0 (skeleton) of 5.** The design, ADRs and build plan are complete; the Order Service and an orchestrator that consumes `order.events` are in place. The saga state machine, the remaining services and failure handling come in Slices 1–3 (see [Build plan](#build-plan)).
+> **Status: in progress – Slice 0 (skeleton) done, Slices 1–5 to come.** The design, ADRs and build plan are complete; the Order Service and an orchestrator that consumes `order.events` are in place. The saga state machine, the remaining services and failure handling come in Slices 1–3 (see [Build plan](#build-plan)).
 
 An e-commerce order flow designed as an orchestrated **Saga** over Kafka: five
 Node/TypeScript services, no direct HTTP between them, each with its own
