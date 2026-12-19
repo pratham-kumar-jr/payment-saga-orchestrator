@@ -33,3 +33,6 @@ pnpm-debug.log*
 
 # Local container state, if a volume is ever bind-mounted rather than named
 .docker-data/
+
+# local AI-assistant config
+CLAUDE.md
